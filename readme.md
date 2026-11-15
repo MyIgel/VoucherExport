@@ -1,4 +1,4 @@
-# Voucher Export
+# Engelsystem Voucher Export
 
 Exports a list of all goodie scores, worked hours etc. per user when `email_goodie` is set.
 
