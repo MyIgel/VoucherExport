@@ -1,3 +1,6 @@
+> [!WARNING]
+> This repository moved to [codeberg.org/MyIgel/VoucherExport](https://codeberg.org/MyIgel/VoucherExport)
+
 # Engelsystem Voucher Export
 
 Exports a list of all goodie scores, worked hours etc. per user when `email_goodie` is set.
